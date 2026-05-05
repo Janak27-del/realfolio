@@ -189,16 +189,17 @@ body {
 }
 
 /* Background Mesh Gradient (Fixed) */
+/* Background Mesh Gradient (Modern Dark Theme) */
 .bg-mesh {
   position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-image: linear-gradient(rgba(10, 12, 16, 0.85), rgba(10, 12, 16, 0.95)), url('images/bg.jpg');
-  background-size: cover;
-  background-position: top center;
-  background-repeat: no-repeat;
+  background:
+    radial-gradient(circle at 15% 50%, rgba(124, 124, 255, 0.15), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgba(0, 255, 213, 0.15), transparent 40%),
+    linear-gradient(135deg, #13151a 0%, #050608 100%);
   z-index: -1;
   pointer-events: none;
 }
